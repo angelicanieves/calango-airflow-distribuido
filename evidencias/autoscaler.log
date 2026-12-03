@@ -1,0 +1,395 @@
+2026-12-03 00:12:45 | INICIO | min=1 max=5 concorrencia=2 intervalo=5s cooldown=30s dry_run=False
+2026-12-03 00:12:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:12:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:12:59 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:04 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:10 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:51 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:13:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:43 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:14:55 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:00 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:15:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:19 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:30 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:47 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:16:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:34 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:49 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:17:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:00 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:24 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:18:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:32 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:43 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:19:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:07 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:34 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:45 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:51 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:20:56 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:02 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:07 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:13 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:24 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:51 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:21:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:19 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:30 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:22:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:19 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:30 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:47 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:23:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:42 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:47 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:53 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:24:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:32 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:43 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:25:59 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:05 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:10 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:16 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:27 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:32 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:38 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:43 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:49 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:26:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:00 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:11 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:17 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:22 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:28 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:33 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:39 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:44 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:50 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:27:55 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:17 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:28 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:34 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:39 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:45 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:50 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:28:56 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:17 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:34 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:29:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:10 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:27 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:33 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:38 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:44 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:49 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:30:55 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:07 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:13 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:19 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:42 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:31:53 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:00 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:17 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:35 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:47 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:32:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:03 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:43 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:33:59 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:05 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:10 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:16 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:22 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:28 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:33 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:39 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:44 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:50 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:34:55 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:41 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:47 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:52 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:35:58 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:04 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:42 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:49 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:36:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:00 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:07 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:13 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:19 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:25 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:31 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:36 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:42 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:48 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:54 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:37:59 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:05 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:11 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:16 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:22 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:28 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:33 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:39 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:44 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:50 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:38:56 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:02 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:09 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:15 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:21 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:27 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:32 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:38 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:44 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:49 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:39:55 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:01 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:06 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:12 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:18 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:23 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:29 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:34 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:40 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:46 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:51 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:40:57 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:02 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:08 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:14 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:20 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:26 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:32 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:37 | demanda=0 (queued=0 running=0) | workers=1 | alvo=1 | acao=MANTER
+2026-12-03 00:41:43 | demanda=12 (queued=12 running=0) | workers=1 | alvo=5 | acao=ESCALAR_ACIMA 1->5
+2026-12-03 00:42:06 | demanda=12 (queued=12 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:42:19 | demanda=12 (queued=11 running=1) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:42:38 | demanda=12 (queued=10 running=2) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:42:51 | demanda=12 (queued=10 running=2) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:43:02 | demanda=12 (queued=10 running=2) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:43:38 | demanda=12 (queued=10 running=2) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:44:00 | demanda=12 (queued=12 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:44:11 | demanda=12 (queued=12 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:44:28 | demanda=12 (queued=12 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:44:52 | demanda=11 (queued=11 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:45:06 | demanda=11 (queued=11 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:45:19 | demanda=10 (queued=10 running=0) | workers=5 | alvo=5 | acao=MANTER
+2026-12-03 00:53:46 | ERRO de leitura (tentando de novo): docker compose ps --status...: Command '['docker', 'compose', 'ps', '--status', 'running', '-q', 'airflow-worker']' timed out after 60 seconds
+2026-12-03 00:54:12 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:54:22 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:54:50 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:00 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:09 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:17 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:24 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:33 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:55:48 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:13 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:23 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:30 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:36 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:42 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:48 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:53 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:56:59 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:04 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:09 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:14 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:20 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:25 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:30 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:35 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:40 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:46 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:51 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:57:56 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:02 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:07 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:12 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:18 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:23 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:28 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:34 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:39 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:44 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:49 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:58:55 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:00 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:05 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:10 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:17 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:25 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:31 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:36 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:42 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:48 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 00:59:54 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:00 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:05 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:10 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:16 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:22 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:28 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:33 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:39 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:44 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:49 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:00:54 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:01 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:06 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:11 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:17 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:22 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:27 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:32 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:39 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:44 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:49 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:01:55 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:02:00 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:02:05 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
+2026-12-03 01:02:11 | ERRO de leitura (tentando de novo): service "postgres-meta" is not running
